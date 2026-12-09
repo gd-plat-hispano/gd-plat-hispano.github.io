@@ -15,6 +15,14 @@
             "country": "Chile",
             "link": "https://www.youtube.com/watch?v=QhyZV6oRqTI",
             "hz": 360
+        },
+        {
+            "user": "FLoppa",
+            "device": "PC",
+            "time": "07:41.612",
+            "country": "Mexico",
+            "link": "https://discord.com/channels/1393494763831033937/1425935663366279339/1578673278330085446",
+            "hz": 200
         }
     ]
 }
