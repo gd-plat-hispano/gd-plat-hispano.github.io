@@ -1,0 +1,19 @@
+{
+    "id": 136763707,
+    "name": "0NE",
+    "tag": "No rated",
+    "author": "MadisonYuko",
+    "creators": ["MadisonYuko"],
+    "verifier": "Landres",
+    "verification": "https://www.youtube.com/watch?v=RNuB8T8-NZU",
+    "password": "gratis",
+    "records": [
+        {
+            "user": "Landres",
+            "device": "PC",
+            "time": "01:25.000",
+            "country": "Mexico",
+            "link": "https://youtu.be/RNuB8T8-NZU"
+        }
+    ]
+}
