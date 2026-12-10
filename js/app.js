@@ -404,7 +404,6 @@ document.addEventListener('DOMContentLoaded', () => {
                             <th>Usuario</th>
                             <th>Plataforma</th>
                             <th>País</th>
-                            <th>Hz</th>
                             <th>Tiempo</th>
                             <th>Evidencia</th>
                         </tr>
