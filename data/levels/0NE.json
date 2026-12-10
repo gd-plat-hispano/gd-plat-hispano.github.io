@@ -1,7 +1,7 @@
 {
     "id": 136763707,
     "name": "0NE",
-    "tag": "No rated",
+    "tag": "Unrated",
     "author": "MadisonYuko",
     "creators": ["MadisonYuko"],
     "verifier": "Landres",
@@ -13,8 +13,7 @@
             "device": "PC",
             "time": "01:25.000",
             "country": "Mexico",
-            "link": "https://youtu.be/RNuB8T8-NZU",
-            "hz": 32
+            "link": "https://youtu.be/RNuB8T8-NZU"
         }
     ]
 }
