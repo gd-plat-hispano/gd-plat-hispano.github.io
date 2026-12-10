@@ -364,7 +364,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 <td><strong>${rec.user}</strong></td>
                 <td><span class="device-tag">${rec.device}</span></td>
                 <td><span class="country-tag clickable-country" data-country="${rec.country}">${rec.country}</span></td>
-                <td>${rec.hz}Hz</td>
                 <td>${rec.time ? `<span class="time-badge">⏱ ${rec.time}</span>` : '—'}</td>
                 <td><a href="${rec.link}" target="_blank" class="record-link">Ver Video</a></td>
             </tr>
