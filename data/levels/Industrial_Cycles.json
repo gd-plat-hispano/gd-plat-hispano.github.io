@@ -1,0 +1,20 @@
+{
+    "id": 149704839,
+    "name": "Industrial Cycles",
+    "tag": "No rated",
+    "author": "ColorSSS",
+    "creators": ["ColorSSS"],
+    "verifier": "Landres",
+    "verification": "https://www.youtube.com/watch?v=n7FIDG58iYk",
+    "password": "gratis",
+    "records": [
+        {
+            "user": "Landres",
+            "device": "PC",
+            "time": "02:57.750",
+            "country": "Mexico",
+            "link": "https://www.youtube.com/watch?v=n7FIDG58iYk",
+            "hz": 240
+        }
+    ]
+}
